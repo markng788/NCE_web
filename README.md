@@ -80,7 +80,7 @@ This project aims to:
 
 * Word clouds and topic clusters
 
-4. Methodology Summary
+### 4. Methodology Summary
 
 The project follows an integrated multi-method workflow:
 
@@ -99,7 +99,7 @@ ML-Based Detection of Negative CE
 Interpretation & Implications
 → Using empirical results to guide managerial decision-making.
 
-5. Managerial Implications
+### 5. Managerial Implications
 
 Companies can use these findings to:
 
